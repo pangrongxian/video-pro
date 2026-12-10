@@ -1,0 +1,31 @@
+{
+  "brandName": "认知成长进化论",
+  "tagline": "看懂世界 · 升级认知 · 进化人生",
+  "disclaimer": "仅代表个人观点，无任何不良导向",
+  "resolution": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "colors": {
+    "primary": "#07162E",
+    "secondary": "#2F80ED",
+    "accent": "#D6A94A",
+    "text": "#F4F2EC",
+    "background": "#171A21",
+    "rimLight": "#FF3B30",
+    "highlightText": "#FFD447"
+  },
+  "tts": {
+    "provider": "edge-tts",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "+12%",
+    "pitch": "-2Hz"
+  },
+  "audio": {
+    "bgmVolume": 0.16,
+    "sfxVolume": 0.35,
+    "narrationVolume": 1.0
+  },
+  "stylePromptPrefix": "Modern graphic novel comic illustration, bold crisp black ink linework, dramatic crimson-red and warm gold rim lighting around the subject, high-contrast cel-shaded shadows, atmospheric deep space navy (#07162E) and electric tech blue (#2F80ED) color-blocked background with subtle golden (#D6A94A) light accents, cinematic 16:9 composition, clean frame with absolutely NO text, NO letters, NO numbers, NO speech bubbles, NO watermarks."
+}

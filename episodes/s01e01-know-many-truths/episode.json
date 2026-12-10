@@ -1,0 +1,457 @@
+{
+  "episodeId": "s01e01-know-many-truths",
+  "title": "为什么你知道很多道理，却依然过不好这一生？",
+  "pillar": "认知觉醒",
+  "styleMode": "cinematic",
+  "resolution": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "brandLogo": "assets/brand/logo.jpg",
+  "tagline": "看懂世界 · 洞察人性 · 进化人生",
+  "closingCard": {
+    "duration": 2.6,
+    "brandName": "认知成长进化论",
+    "tagline": "看懂世界 · 洞察人性 · 进化人生"
+  },
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "+16%",
+  "pitch": "-4Hz",
+  "maxCaptionChars": 16,
+  "bgm": {
+    "mode": "cinematic_synth",
+    "volume": 0.14,
+    "mood": "cinematic piano strings ambient electronic progression"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "image": "scene-01.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "heroSubtitles": [
+        {
+          "variant": "hook",
+          "position": "upper",
+          "startOffset": 0.15,
+          "duration": 3.8,
+          "lines": [
+            { "text": "你知道很多道理", "highlights": [] },
+            { "text": "为什么依然过不好这一生？", "highlights": ["过不好这一生"] }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "你有没有发现一个很奇怪的现象？",
+          "highlights": ["奇怪的现象"],
+          "pauseAfterMs": 180
+        },
+        {
+          "text": "我们听过无数道理，收藏过无数干货，也看过很多改变人生的方法。",
+          "highlights": ["无数道理", "改变人生"],
+          "pauseAfterMs": 200
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "image": "scene-02.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "lines": [
+        {
+          "text": "我们知道要自律，知道要努力，知道要长期主义。",
+          "highlights": ["自律", "努力", "长期主义"],
+          "pauseAfterMs": 200
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "image": "scene-03.jpg",
+      "motion": "hold_breathe",
+      "transition": "dip_black",
+      "lines": [
+        {
+          "text": "可是几年过去了，生活好像并没有发生太大的变化。",
+          "highlights": ["没有发生太大的变化"],
+          "pauseAfterMs": 200
+        },
+        {
+          "text": "你明明知道应该怎么做，却依然重复着昨天的生活。问题到底出在哪里？",
+          "highlights": ["重复着昨天的生活", "问题"],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "image": "scene-04.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "lines": [
+        {
+          "text": "因为你可能误解了一件事：知道一个道理，不代表你真正拥有了它。",
+          "highlights": ["误解", "真正拥有"],
+          "pauseAfterMs": 220
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "image": "scene-05.jpg",
+      "motion": "pan_right",
+      "transition": "soft_wipe",
+      "lines": [
+        {
+          "text": "你知道早睡有益健康，却依然熬夜。",
+          "highlights": ["熬夜"],
+          "pauseAfterMs": 180
+        },
+        {
+          "text": "你知道应该坚持运动，却总是告诉自己明天开始。",
+          "highlights": ["明天开始"],
+          "pauseAfterMs": 180
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "image": "scene-06.jpg",
+      "motion": "zoom_out",
+      "transition": "crossfade",
+      "heroSubtitles": [
+        {
+          "variant": "thesis",
+          "position": "upper",
+          "startOffset": 0.4,
+          "duration": 4.2,
+          "lines": [
+            { "text": "知道，不等于做到", "highlights": ["做到"] },
+            { "text": "学习，不等于成长", "highlights": ["成长"] }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "你知道应该提升能力，却把大量时间花在刷短视频上。",
+          "highlights": ["提升能力", "刷短视频"],
+          "pauseAfterMs": 200
+        },
+        {
+          "text": "你以为自己在不断学习，但实际上，你可能只是在不断收集一种感觉：我已经在进步了。",
+          "highlights": ["一种感觉", "进步"],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "image": "scene-07.jpg",
+      "motion": "hold_breathe",
+      "transition": "dip_black",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "center",
+          "startOffset": 0.2,
+          "duration": 2.6,
+          "lines": [
+            { "text": "知识带来的满足感", "highlights": [] },
+            { "text": "不等于现实中的进步", "highlights": ["现实中的进步"] }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "可知识带来的满足感，并不等于现实中的进步。",
+          "highlights": ["满足感", "现实中的进步"],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "image": "scene-08.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "lines": [
+        {
+          "text": "第二个原因，是你正在被即时满足控制。",
+          "highlights": ["即时满足"],
+          "pauseAfterMs": 200
+        },
+        {
+          "text": "人天生倾向于选择容易获得的快乐。刷一条视频，只需要几秒钟。吃一顿喜欢的食物，马上就能开心。",
+          "highlights": ["容易获得的快乐", "几秒钟", "马上"],
+          "pauseAfterMs": 220
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "image": "scene-09.jpg",
+      "motion": "drift_up",
+      "transition": "soft_wipe",
+      "heroSubtitles": [
+        {
+          "variant": "thesis",
+          "position": "upper",
+          "startOffset": 0.5,
+          "duration": 3.4,
+          "lines": [
+            { "text": "你不是没有时间", "highlights": [] },
+            { "text": "你只是习惯了即时满足", "highlights": ["即时满足"] }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "但真正能够改变人生的事情，往往恰恰相反。",
+          "highlights": ["改变人生"],
+          "pauseAfterMs": 200
+        },
+        {
+          "text": "学习需要时间，锻炼需要坚持，积累需要耐心，改变需要承受短期的不舒服。",
+          "highlights": ["时间", "坚持", "耐心", "不舒服"],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "image": "scene-10.jpg",
+      "motion": "zoom_in",
+      "transition": "dip_black",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "center",
+          "startOffset": 2.0,
+          "duration": 2.8,
+          "lines": [
+            { "text": "明天，往往只是", "highlights": [] },
+            { "text": "今天的重复", "highlights": ["今天的重复"] }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "于是，我们的大脑不断寻找容易的事情，把困难的事情留给明天。",
+          "highlights": ["容易的事情", "留给明天"],
+          "pauseAfterMs": 240
+        },
+        {
+          "text": "可问题是：明天，往往只是今天的重复。",
+          "highlights": ["今天的重复"],
+          "pauseAfterMs": 360
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "image": "scene-11.jpg",
+      "motion": "zoom_out",
+      "transition": "crossfade",
+      "lines": [
+        {
+          "text": "第三个原因，是你不愿意离开自己的舒适区。",
+          "highlights": ["舒适区"],
+          "pauseAfterMs": 200
+        },
+        {
+          "text": "我们总是希望改变，却又害怕改变带来的不确定性。",
+          "highlights": ["害怕", "不确定性"],
+          "pauseAfterMs": 220
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "image": "scene-12.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "heroSubtitles": [
+        {
+          "variant": "thesis",
+          "position": "upper",
+          "startOffset": 0.6,
+          "duration": 3.4,
+          "lines": [
+            { "text": "你害怕的不是改变", "highlights": [] },
+            { "text": "而是改变之后的不确定性", "highlights": ["不确定性"] }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "想换一份工作，却担心失去稳定。想学习新技能，却害怕自己学不会。想做一件真正喜欢的事情，却总在意别人怎么看。",
+          "highlights": ["失去稳定", "学不会", "别人怎么看"],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "image": "scene-13.jpg",
+      "motion": "zoom_in",
+      "transition": "soft_wipe",
+      "lines": [
+        {
+          "text": "于是，你开始给自己寻找各种理由：等有时间了再开始，等准备好了再行动，等条件成熟了再改变。",
+          "highlights": ["各种理由", "再开始", "再行动"],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "image": "scene-14.jpg",
+      "motion": "drift_up",
+      "transition": "crossfade",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "center",
+          "startOffset": 1.0,
+          "duration": 2.6,
+          "lines": [
+            { "text": "不是准备好了才开始", "highlights": [] },
+            { "text": "而是开始了才准备充分", "highlights": ["开始了"] }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "可是你有没有想过：很多时候，不是准备好了才开始，而是开始了，才慢慢变得准备充分。",
+          "highlights": ["开始了", "准备充分"],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "image": "scene-15.jpg",
+      "motion": "zoom_in",
+      "transition": "dip_black",
+      "lines": [
+        {
+          "text": "那么，一个人究竟应该如何改变？其实没有那么复杂。",
+          "highlights": ["如何改变"],
+          "pauseAfterMs": 200
+        },
+        {
+          "text": "第一，少收藏一些道理，多完成一件事情。",
+          "highlights": ["少收藏", "多完成"],
+          "pauseAfterMs": 180
+        },
+        {
+          "text": "第二，不要等待完美的时机，先从最小的行动开始。",
+          "highlights": ["最小的行动"],
+          "pauseAfterMs": 200
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "image": "scene-16.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "heroSubtitles": [
+        {
+          "variant": "thesis",
+          "position": "upper",
+          "startOffset": 0.4,
+          "duration": 3.2,
+          "lines": [
+            { "text": "少一点知道，多一点做到", "highlights": ["做到"] },
+            { "text": "让认知变成行动", "highlights": ["行动"] }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "第三，建立长期主义，把注意力从短暂的快乐，转移到长期的积累。",
+          "highlights": ["长期主义", "长期的积累"],
+          "pauseAfterMs": 220
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "image": "scene-17.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "lines": [
+        {
+          "text": "第四，定期复盘自己，不要只问今天学到了什么，更要问：今天的我，究竟改变了什么？",
+          "highlights": ["复盘自己", "改变了什么"],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "image": "scene-18.jpg",
+      "motion": "zoom_out",
+      "transition": "soft_wipe",
+      "lines": [
+        {
+          "text": "真正的成长，不是你听过多少道理，而是这些道理，最终有没有变成你的习惯、选择和行动。",
+          "highlights": ["习惯", "选择", "行动"],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "image": "scene-19.jpg",
+      "motion": "drift_up",
+      "transition": "crossfade",
+      "lines": [
+        {
+          "text": "一个人真正的进化，不是知道得越来越多，而是能够一次又一次地打破过去的自己。",
+          "highlights": ["打破过去的自己"],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "你不需要在今天改变整个人生，你只需要从今天开始，不再重复昨天。",
+          "highlights": ["不再重复昨天"],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "image": "scene-20.jpg",
+      "motion": "hold_breathe",
+      "transition": "dip_black",
+      "heroSubtitles": [
+        {
+          "variant": "closing",
+          "position": "center",
+          "startOffset": 0.4,
+          "duration": 4.2,
+          "lines": [
+            { "text": "道理不会改变命运", "highlights": [] },
+            { "text": "行动才会", "highlights": ["行动才会"] }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "记住：道理不会自动改变命运，只有行动，才会让认知真正产生价值。",
+          "highlights": ["行动", "产生价值"],
+          "pauseAfterMs": 280
+        },
+        {
+          "text": "这里是认知成长进化论。看懂世界，洞察人性，进化人生。",
+          "highlights": ["认知成长进化论"],
+          "pauseAfterMs": 200
+        }
+      ]
+    }
+  ]
+}

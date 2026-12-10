@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "outputDir": "/Users/rongxianpang/Desktop/video-pro/episodes/s01e03-true-financial-freedom/cover-project/.hyperframes/artifacts/snapshots/c0042496-6a89-4518-a92a-ecf62dbfb801",
+  "frames": [
+    {
+      "path": "/Users/rongxianpang/Desktop/video-pro/episodes/s01e03-true-financial-freedom/cover-project/.hyperframes/artifacts/snapshots/c0042496-6a89-4518-a92a-ecf62dbfb801/frame-00-at-0.5s.png",
+      "time": 0.5
+    },
+    {
+      "path": "/Users/rongxianpang/Desktop/video-pro/episodes/s01e03-true-financial-freedom/cover-project/.hyperframes/artifacts/snapshots/c0042496-6a89-4518-a92a-ecf62dbfb801/frame-01-at-0.95s.png",
+      "time": 0.95
+    }
+  ],
+  "contactSheets": [
+    "/Users/rongxianpang/Desktop/video-pro/episodes/s01e03-true-financial-freedom/cover-project/.hyperframes/artifacts/snapshots/c0042496-6a89-4518-a92a-ecf62dbfb801/contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.10.23",
+    "latestVersion": "0.10.23",
+    "updateAvailable": false,
+    "checkedAt": "2026-12-08T15:47:16.095Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 4
+  }
+}

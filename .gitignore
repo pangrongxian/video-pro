@@ -1,0 +1,27 @@
+# OS & Editor
+.DS_Store
+**/.DS_Store
+
+# Python / Node / Cache
+__pycache__/
+*.pyc
+node_modules/
+.fast_cache/
+**/.fast_cache/
+.hyperframes/
+**/.hyperframes/
+
+# Generated Media & Heavy Render Outputs
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+episodes/*/assets/images/
+episodes/*/assets/audio/_lines/
+episodes/*/hf-project/
+episodes/*/cover-project/assets/
+episodes/*/cover.png
+
+# Legacy local scratch pack
+break-boundaries-pack/

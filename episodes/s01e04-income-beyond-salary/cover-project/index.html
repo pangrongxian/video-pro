@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>第四期封面｜认知成长进化论</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@500;700;900&display=swap" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #07162E;
+        font-family: "Noto Serif SC", "Noto Sans SC", serif;
+        color: #F7F4EC;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+      }
+      .bg-img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 72%;
+      }
+      .scrim {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(ellipse at 52% 38%, rgba(7, 16, 32, 0.52) 0%, rgba(7, 16, 32, 0.80) 72%, rgba(5, 10, 20, 0.92) 100%),
+          linear-gradient(to bottom, rgba(5, 11, 22, 0.86) 0%, rgba(5, 11, 22, 0.44) 34%, rgba(5, 11, 22, 0.14) 68%, rgba(5, 11, 22, 0.56) 100%);
+      }
+      .brand-bar {
+        position: absolute;
+        top: 30px;
+        left: 0;
+        right: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+      }
+      .brand-logo {
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid rgba(235, 195, 112, 0.85);
+        box-shadow: 0 0 24px rgba(235, 195, 112, 0.35), 0 6px 20px rgba(0, 0, 0, 0.75);
+      }
+      .brand-divider {
+        width: 2px;
+        height: 54px;
+        background: linear-gradient(180deg, transparent, #EBC370, transparent);
+      }
+      .brand-meta {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .brand-name {
+        font-size: 36px;
+        font-weight: 900;
+        letter-spacing: 5px;
+        color: #EBC370;
+        text-shadow: 0 3px 14px rgba(0, 0, 0, 0.9);
+      }
+      .brand-tagline {
+        font-family: "Noto Sans SC", sans-serif;
+        font-size: 18px;
+        font-weight: 500;
+        letter-spacing: 4px;
+        color: rgba(247, 244, 236, 0.9);
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+      }
+      .cover-center {
+        position: absolute;
+        left: 90px;
+        right: 90px;
+        top: 128px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .title-white {
+        font-size: 90px;
+        font-weight: 900;
+        line-height: 1.14;
+        letter-spacing: 5px;
+        color: #FAF7F0;
+        -webkit-text-stroke: 2px #09101C;
+        paint-order: stroke fill;
+        text-shadow:
+          0 8px 26px rgba(0, 0, 0, 0.92),
+          0 2px 6px rgba(0, 0, 0, 0.95);
+        margin-bottom: 6px;
+      }
+      .glow-beam {
+        position: relative;
+        width: 960px;
+        height: 2px;
+        background: linear-gradient(90deg, transparent 0%, rgba(255, 224, 140, 0.95) 50%, transparent 100%);
+        box-shadow: 0 0 18px 2px rgba(244, 198, 98, 0.55);
+        margin: 4px 0;
+      }
+      .glow-beam::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: 240px;
+        height: 6px;
+        border-radius: 50%;
+        background: radial-gradient(ellipse at center, rgba(255, 243, 196, 0.85) 0%, transparent 72%);
+      }
+      .title-gold {
+        font-size: 98px;
+        font-weight: 900;
+        line-height: 1.16;
+        letter-spacing: 5px;
+        color: #F4CB73;
+        background: linear-gradient(180deg, #FFF1BF 0%, #F1C465 55%, #C98B2B 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.95)) drop-shadow(0 0 22px rgba(235, 185, 82, 0.28));
+        margin: 4px 0 6px;
+      }
+      .sub-row {
+        margin-top: 10px;
+        display: flex;
+        align-items: center;
+        gap: 22px;
+      }
+      .sub-line {
+        width: 120px;
+        height: 1.5px;
+        background: linear-gradient(90deg, transparent, rgba(245, 242, 234, 0.72));
+      }
+      .sub-line.right {
+        background: linear-gradient(90deg, rgba(245, 242, 234, 0.72), transparent);
+      }
+      .sub-text {
+        font-family: "Noto Serif SC", "Noto Sans SC", serif;
+        font-size: 34px;
+        font-weight: 700;
+        letter-spacing: 3px;
+        color: #F5F2EA;
+        text-shadow: 0 3px 14px rgba(0, 0, 0, 0.95);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-width="1920" data-height="1080" data-duration="1">
+      <img class="bg-img" src="assets/cover-bg.jpg" alt="cover background" />
+      <div class="scrim"></div>
+
+      <div class="brand-bar">
+        <img class="brand-logo" src="assets/logo.jpg" alt="认知成长进化论" />
+        <div class="brand-divider"></div>
+        <div class="brand-meta">
+          <div class="brand-name">认知成长进化论</div>
+          <div class="brand-tagline">看懂世界 · 洞察人性 · 进化人生</div>
+        </div>
+      </div>
+
+      <div class="cover-center">
+        <div class="title-white">工资之外，</div>
+        <div class="glow-beam"></div>
+        <div class="title-gold">你急需第二种赚钱能力</div>
+        <div class="glow-beam"></div>
+        <div class="sub-row">
+          <div class="sub-line"></div>
+          <div class="sub-text">真正的安全感，是离开平台依然能养活自己。</div>
+          <div class="sub-line right"></div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

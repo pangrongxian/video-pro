@@ -1,0 +1,1043 @@
+{
+  "episodeId": "s01e05-debt-three-truths",
+  "title": "如果你现在负债累累，一定要尽早明白这三个道理",
+  "pillar": "财富认知 · 负债自救 · 人生主动权",
+  "styleMode": "cinematic",
+  "resolution": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "brandLogo": "assets/brand/logo.jpg",
+  "tagline": "思想解读 · 看懂世界 · 洞察人性 · 进化人生",
+  "closingCard": {
+    "duration": 3.5,
+    "brandName": "认知成长进化论",
+    "tagline": "看懂世界 · 洞察人性 · 进化人生"
+  },
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "+16%",
+  "pitch": "-4Hz",
+  "maxCaptionChars": 15,
+  "bgm": {
+    "mode": "cinematic_synth",
+    "volume": 0.16,
+    "mood": "low restrained tense piano intro, analytical strings mid, alert restraint then warm hopeful resolution"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "image": "scene-01.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, quiet pre-dawn urban apartment bedroom, an exhausted late-20s young Chinese man in a dark t-shirt sitting on the edge of his bed staring at a glowing smartphone beside his pillow, deep midnight navy shadows and cold blue screen light, calm dark upper-left space for opening title, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "hook",
+          "position": "upper",
+          "startOffset": 0.25,
+          "duration": 3.8,
+          "lines": [
+            {
+              "text": "负债累累，甚至走投无路",
+              "highlights": [
+                "走投无路"
+              ]
+            },
+            {
+              "text": "先别急着翻身",
+              "highlights": [
+                "先别急着翻身"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "如果你现在负债累累，甚至已经走投无路了，我劝你先别急着翻身。",
+          "highlights": [
+            "先别急着翻身"
+          ],
+          "pauseAfterMs": 280
+        },
+        {
+          "text": "你先回答自己三个问题。",
+          "highlights": [
+            "三个问题"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "image": "scene-02.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, high-angle close-up over a dim kitchen table at dawn, a worried young woman's hands resting near scattered plain paper bill envelopes, folded receipts, a cold coffee mug, and a vibrating face-up smartphone with faint crimson notification glow, moody navy shadows, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第一，你是不是每天睁开眼睛，想的第一件事就是钱？",
+          "highlights": [
+            "第一件事就是钱"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "工资还没到账，已经被各种账单安排得明明白白。",
+          "highlights": [
+            "被各种账单安排"
+          ],
+          "pauseAfterMs": 240
+        },
+        {
+          "text": "手机一响，你就下意识地紧张。别人过节想着去哪玩，你过节想着这个月的账单怎么办。",
+          "highlights": [
+            "下意识地紧张"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "image": "scene-03.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, candid medium side-shot inside an overcast evening commuter bus, a tired 38-year-old Chinese working father wearing a worn dark canvas jacket leaning his head gently against condensation-speckled glass with blurred city streetlights outside, muted steel-blue tones, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第二，你是不是每天都在拼命赚钱，却发现自己越来越穷？",
+          "highlights": [
+            "越来越穷"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "白天上班，晚上兼职，周末也不敢休息。一个月累死累活挣来的钱，还完债、交完房租、吃完饭，所剩无几。",
+          "highlights": [
+            "所剩无几"
+          ],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "image": "scene-04.jpg",
+      "motion": "zoom_out",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, rear-three-quarter medium-wide shot inside a narrow dim home office late at night, an exhausted 35-year-old Chinese office woman in a dark knit sweater slumped slightly before a cool glowing laptop surrounded by empty mugs and stacked binders, deep blue-black shadows, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "你以为自己不够努力？不，你可能只是陷入了一种低效率的赚钱循环：每天都在消耗自己的时间，却没有建立任何新的赚钱能力。",
+          "highlights": [
+            "低效率的赚钱循环"
+          ],
+          "pauseAfterMs": 340
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "image": "scene-05.jpg",
+      "motion": "hold_breathe",
+      "transition": "dip_black",
+      "sfx": "impact-bass-1.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, tight dramatic close-up in a dark room lit by cold screen glare and subtle crimson rim light, a stressed mid-30s man with glasses staring intensely off-frame at a tempting financial pitch with conflicted desperate hope, uncluttered dark midnight backdrop upper-center for quote, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.3,
+          "duration": 4.4,
+          "lines": [
+            {
+              "text": "负债的人最容易犯的错误",
+              "highlights": []
+            },
+            {
+              "text": "就是太想翻身，反而把自己推向更深的坑",
+              "highlights": [
+                "把自己推向更深的坑"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "第三，你是不是特别想找一个机会，一把把所有问题解决？",
+          "highlights": [
+            "一把把所有问题解决"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "有人告诉你投资能翻身，你心动了；有人告诉你创业能暴富，你想试试；有人告诉你项目稳赚不赔，你恨不得把最后一点钱投进去。",
+          "highlights": [
+            "稳赚不赔"
+          ],
+          "pauseAfterMs": 300
+        },
+        {
+          "text": "我告诉你，越是这个时候，你越要清醒。负债的人最容易犯的错误，就是太想翻身，反而一次又一次把自己推向更深的坑。",
+          "highlights": [
+            "推向更深的坑"
+          ],
+          "pauseAfterMs": 420
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "image": "scene-06.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, wide contemplative night shot of an empty concrete pedestrian overpass spanning dark urban avenues, a poised 30-year-old woman in a dark charcoal trench coat pausing mid-bridge gazing across cool city streetlights, sober quiet clarity, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "今天，我不跟你讲什么一年翻身，也不跟你讲什么轻轻松松赚大钱。我只讲三个真正值得你记住的道理。",
+          "highlights": [
+            "三个真正值得你记住的道理"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "image": "scene-07.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, symmetrical wide architectural corridor inside a sleek dark building at twilight, three distinct geometric doorways illuminated by warm amber light beams cutting across deep ocean-navy shadows, clear visual metaphor of three turning-point truths, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第一，别再逃避，你必须亲手拿回人生的主动权。第二，别再只靠卖时间赚钱，你必须建立第二种收入能力。第三，别再幻想一把翻身，你必须学会识别机会和陷阱。",
+          "highlights": [
+            "拿回人生的主动权",
+            "第二种收入能力",
+            "识别机会和陷阱"
+          ],
+          "pauseAfterMs": 300
+        },
+        {
+          "text": "如果你现在正处在人生低谷，这三句话，一定要听进去。",
+          "highlights": [
+            "一定要听进去"
+          ],
+          "pauseAfterMs": 360
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "image": "scene-08.jpg",
+      "motion": "pan_right",
+      "transition": "soft_wipe",
+      "sfx": "whoosh-cinematic.mp3",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "第一道理 · 学会自救",
+        "headline": "别再逃避，亲手拿回人生的主动权"
+      },
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, layered medium shot in a quiet overcast dining room, foreground focus on a resolute 40-year-old man sitting upright with arms folded while an elderly parent silhouette sits softly blurred across the table, calm upper-left space for chapter card, muted cool-grey daylight, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第一句话：负债以后，别再等别人救你，你必须先学会自救。",
+          "highlights": [
+            "别再等别人救你"
+          ],
+          "pauseAfterMs": 280
+        },
+        {
+          "text": "这句话可能不好听，但你必须明白。你可以向家人求助，可以接受朋友的帮助，也可以通过正规渠道寻求专业支持。但你不能把自己的人生，寄托在别人愿不愿意帮你上。",
+          "highlights": [
+            "不能把自己的人生，寄托在别人"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "image": "scene-09.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, over-the-shoulder close-up in a dim evening bedroom, a late-20s woman in a grey hoodie pulling back hesitantly from an overflowing drawer of unopened paper envelopes while flipping a ringing smartphone face-down, cold blue and faint crimson accents, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "你仔细想想，自己是不是也有过这样的经历？账单不敢看，电话不敢接，消息不敢点开。",
+          "highlights": [
+            "账单不敢看，电话不敢接"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "每天都在想着怎么还钱，却始终不敢真正算清楚自己到底欠了多少。",
+          "highlights": [
+            "不敢真正算清楚"
+          ],
+          "pauseAfterMs": 280
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "image": "scene-10.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, overhead top-down conceptual still life on a cool dark desk: tangled charging cables and plain dark card sleeves looping tightly around a closed blank notepad under stark steel-blue overhead light, sharp graphic contrast metaphor for borrowing from Peter to pay Paul, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "今天从这个平台借一点，明天从那个地方周转一下。以为暂时缓解了压力，实际上却可能让债务越来越复杂。",
+          "highlights": [
+            "让债务越来越复杂"
+          ],
+          "pauseAfterMs": 280
+        },
+        {
+          "text": "最可怕的不是你现在欠了多少钱，而是你明明不知道问题有多严重，却还在用新的问题掩盖旧的问题。",
+          "highlights": [
+            "用新的问题掩盖旧的问题"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "image": "scene-11.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, medium shot at a cleared wooden desk lit by a warm golden amber brass lamp slicing through deep midnight shadows, a focused 34-year-old man in a rolled-sleeve dark shirt neatly sorting paper bill envelopes beside an open blank ruled notebook and dark pen, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "所以，别再骗自己了。拿出一张纸，把所有债务一笔一笔列出来。",
+          "highlights": [
+            "一笔一笔列出来"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "欠谁的钱、还剩多少本金、利率和费用是多少、什么时候到期、有没有逾期、有没有担保或者抵押，全都写清楚。",
+          "highlights": [
+            "全都写清楚"
+          ],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "image": "scene-12.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, crisp tabletop close-up under warm lamp light, an ordinary woman's natural hands holding a fountain pen beside an open grid ledger filled only with clean abstract lines and checkmarks, a plain unlit calculator, and living-expense folders, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "然后再算一算：你每个月真正能拿到多少钱？吃饭、房租、交通这些必要开支是多少？扣除基本生活费用以后，到底还有多少现金可以安排？",
+          "highlights": [
+            "还有多少现金可以安排"
+          ],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "image": "scene-13.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "sfx": "impact-bass-1.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, minimalist negative-space medium portrait in a quiet dimly lit room, a composed 36-year-old bearded man sitting in side profile facing soft cool dawn window light with unflinching honest gaze, wide uncluttered dark wall upper-center for featured quote, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.3,
+          "duration": 4.2,
+          "lines": [
+            {
+              "text": "你连自己面对的是什么问题",
+              "highlights": []
+            },
+            {
+              "text": "都不愿意搞清楚，还谈什么翻身？",
+              "highlights": [
+                "还不愿意搞清楚",
+                "谈什么翻身"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "别嫌麻烦。你连自己的真实处境都不敢面对，还谈什么翻身？",
+          "highlights": [
+            "不敢面对，还谈什么翻身"
+          ],
+          "pauseAfterMs": 360
+        },
+        {
+          "text": "同时，不要因为害怕就盲目借新还旧，也不要相信那些花钱就能保证消债、删除征信记录的所谓捷径。正规协商和专业法律支持，才是最稳妥的路径。",
+          "highlights": [
+            "不要盲目借新还旧"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "image": "scene-14.jpg",
+      "motion": "zoom_out",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, dignified medium-wide shot inside a bright tidy morning apartment, a calm 30-year-old woman in neat casual knitwear standing beside an organized desk firmly closing her ledger as cool night shadows clear into crisp daylight, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "记住：你可以暂时没有能力解决所有问题，但你不能连自己面对的是什么问题，都不愿意搞清楚。",
+          "highlights": [
+            "不能连自己面对的是什么问题，都不愿意搞清楚"
+          ],
+          "pauseAfterMs": 320
+        },
+        {
+          "text": "自救的第一步，不是突然赚到一大笔钱，而是停止逃避，重新拿回对自己生活的控制权。",
+          "highlights": [
+            "拿回对自己生活的控制权"
+          ],
+          "pauseAfterMs": 360
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "image": "scene-15.jpg",
+      "motion": "pan_right",
+      "transition": "soft_wipe",
+      "sfx": "whoosh-cinematic.mp3",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "第二道理 · 能力升级",
+        "headline": "别只靠卖时间赚钱，建立第二种赚钱能力"
+      },
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, wide eye-level morning metro station scene with diverse everyday commuters—office workers, uniformed technicians, and young professionals—walking steadily toward a gleaming train under warm morning sunbeams, uncluttered dark upper-left awning for chapter card, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第二句话：不要只想着多干几个小时，你必须建立第二种赚钱能力。",
+          "highlights": [
+            "第二种赚钱能力"
+          ],
+          "pauseAfterMs": 280
+        },
+        {
+          "text": "我说这句话，不是让你辞职，也不是让你看不起打工。恰恰相反，如果你现在负债了，稳定的工作收入就是你最重要的安全垫。该上班上班，先保证持续的现金流。",
+          "highlights": [
+            "最重要的安全垫"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "image": "scene-16.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, side-profile medium shot inside an authentic workshop or warehouse at dusk, a hardworking 45-year-old male technician in clean navy work coveralls wiping sweat from his brow while glancing up at an unnumbered wall clock under cool fluorescent light, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "但问题来了：如果你每天只能靠出卖时间获得收入，一旦停止工作，收入是不是也会跟着停止？",
+          "highlights": [
+            "出卖时间获得收入"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "你今天干十个小时，挣十个小时的钱；明天不干，就没有明天的钱。你再努力，身体和时间终究有上限。",
+          "highlights": [
+            "身体和时间终究有上限"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "image": "scene-17.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, dramatic low-angle upward shot inside an evening stairwell, a thoughtful 28-year-old man in an olive jacket pausing halfway up concrete stairs between cool steel-blue shadows below and warm golden doorway light above, uncluttered dark ceiling upper-center for quote, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.3,
+          "duration": 4.2,
+          "lines": [
+            {
+              "text": "你不是不能吃苦",
+              "highlights": []
+            },
+            {
+              "text": "而是不能一辈子只会用吃苦解决所有问题",
+              "highlights": [
+                "只会用吃苦解决所有问题"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "这才是普通人真正应该警惕的地方。你不是不能吃苦，而是不能一辈子只会用吃苦解决所有问题。",
+          "highlights": [
+            "不能一辈子只会用吃苦"
+          ],
+          "pauseAfterMs": 360
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "image": "scene-18.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, warm evening interior shot at a modest home desk, a focused 31-year-old young woman in round glasses leaning forward studying abstract editing timeline bars on a laptop while jotting notes under a warm amber lamp after work, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "真正值得你思考的是：除了现在这份工作，你还能用什么能力创造收入？",
+          "highlights": [
+            "用什么能力创造收入"
+          ],
+          "pauseAfterMs": 240
+        },
+        {
+          "text": "你会不会写东西、剪视频、做设计、做销售，或者懂不懂某个行业，有没有一项别人愿意付钱购买的技能？这些才是你未来可能拥有的第二种收入能力。",
+          "highlights": [
+            "第二种收入能力"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "image": "scene-19.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, three-quarter medium shot inside a sharp indie creative studio, a confident 29-year-old male visual designer in a slate hoodie working smoothly with a digital stylus tablet and color swatches under balanced cool cyan window light and warm lamp glow, uncluttered upper-center backdrop for quote, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.3,
+          "duration": 4.0,
+          "lines": [
+            {
+              "text": "AI不是印钞机",
+              "highlights": [
+                "不是印钞机"
+              ]
+            },
+            {
+              "text": "互联网也不是提款机",
+              "highlights": [
+                "也不是提款机"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "更重要的是，现在的互联网和AI工具，确实降低了普通人学习、创作和交付工作的门槛。",
+          "highlights": [
+            "降低了交付工作的门槛"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "但我也要告诉你：AI不是印钞机，互联网也不是提款机。工具只能提高效率，真正决定你能不能赚钱的，还是你能不能解决别人的问题。",
+          "highlights": [
+            "解决别人的问题"
+          ],
+          "pauseAfterMs": 360
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "image": "scene-20.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, natural daylight medium shot inside a sunlit neighborhood artisan bakery, a poised 38-year-old female business consultant in a dark blazer pointing to clean blank packaging boxes on the counter while chatting constructively with a middle-aged shopkeeper in an apron, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "会写文案可以研究企业内容服务，懂设计可以用AI提效交付，熟悉行业可以把经验整理成咨询或解决方案，有销售经验可以做线上获客和服务。",
+          "highlights": [
+            "变成别人愿意付钱的价值"
+          ],
+          "pauseAfterMs": 280
+        },
+        {
+          "text": "真正的机会，不是盲目追逐平台流量，而是把自己的能力变成别人愿意付钱购买的价值。",
+          "highlights": [],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "image": "scene-21.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, over-the-shoulder medium shot at a bright neighborhood cafe wood table, a young male freelance creator showing clean abstract layout samples on a tablet screen to an attentive small-shop owner sitting opposite in warm afternoon window sunlight, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "怎么开始？先别想着注册公司、租办公室、招团队。你最需要的不是增加成本，而是低成本验证能力。",
+          "highlights": [
+            "低成本验证能力"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "选一个熟悉的方向，学一项具体技能，做出一个可展示的成果，去找真实客户看看愿不愿付费，从一次小交付开始慢慢积累。",
+          "highlights": [
+            "从一次小交付开始"
+          ],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "image": "scene-22.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, wide symmetrical twilight shot across a sweeping city bridge linking quiet residential blocks on the left to warm-lit creative studio towers ahead on the right, diverse pedestrians walking steadily forward, calm deep-blue sky upper-center for quote, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.3,
+          "duration": 4.2,
+          "lines": [
+            {
+              "text": "打工解决今天的生存问题",
+              "highlights": []
+            },
+            {
+              "text": "能力决定明天的选择空间",
+              "highlights": [
+                "决定明天的选择空间"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "打工解决今天的生存问题，能力决定明天的选择空间。",
+          "highlights": [
+            "能力决定明天的选择空间"
+          ],
+          "pauseAfterMs": 340
+        },
+        {
+          "text": "别因为眼前缺钱就放弃建立未来能力，也别为了改变未来丢掉今天的现金流。一边稳住今天，一边为明天增加新的可能。",
+          "highlights": [
+            "一边稳住今天，一边为明天增加可能"
+          ],
+          "pauseAfterMs": 360
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "image": "scene-23.jpg",
+      "motion": "zoom_out",
+      "transition": "dip_black",
+      "sfx": "whoosh-cinematic.mp3",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "第三道理 · 远离陷阱",
+        "headline": "越想翻身，越不能拿最后的退路去赌博"
+      },
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, moody dusk shot from inside a dark quiet apartment looking through rain-speckled glass toward flashy blurred red-and-gold commercial neon reflections outside, a cautious 42-year-old man standing calmly indoors in silhouette, dark upper-left glass kept clear for chapter card, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第三句话：你越是负债，越要远离那些让你一夜翻身的机会。",
+          "highlights": [
+            "远离让你一夜翻身的机会"
+          ],
+          "pauseAfterMs": 300
+        },
+        {
+          "text": "人在极度缺钱时，判断力最容易被情绪左右。越着急，越容易信那些“稳赚不赔、投几千赚几万、借钱做生意一把回本”的承诺。",
+          "highlights": [
+            "判断力最容易被情绪左右"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "image": "scene-24.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, sharp eye-level close-up at a dark table, a skeptical 33-year-old woman looking critically at a glowing laptop displaying abstract spiking red-tinted chart shapes while keeping her hand flat on the desk without clicking, high-contrast cold-to-crimson lighting, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "可你有没有想过：如果这个机会真的稳赚不赔，对方为什么要急着让你掏钱？",
+          "highlights": [
+            "为什么要急着让你掏钱"
+          ],
+          "pauseAfterMs": 280
+        },
+        {
+          "text": "如果你连损失几千块都承受不起，又凭什么认为自己能承担一个高风险项目？",
+          "highlights": [
+            "连损失几千块都承受不起"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "image": "scene-25.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "sfx": "impact-bass-1.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, bold minimalist architectural shot inside a quiet concrete urban underpass, a resolute young man in a dark jacket turning firmly away from an alluring glowing crimson side alley to walk straight down the clear cool corridor ahead, uncluttered dark arch upper-center for quote, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.3,
+          "duration": 4.6,
+          "lines": [
+            {
+              "text": "当一个人已经承受不起损失时",
+              "highlights": []
+            },
+            {
+              "text": "最该远离让你承担更大风险的机会",
+              "highlights": [
+                "承担更大风险的机会"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "当一个人已经承受不起损失时，最应该远离的，就是那些让他承担更大风险的机会。",
+          "highlights": [
+            "承担更大风险的机会"
+          ],
+          "pauseAfterMs": 400
+        }
+      ]
+    },
+    {
+      "id": "s26",
+      "image": "scene-26.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, over-the-shoulder close-up in a calm evening room, a 30-year-old woman's hand firmly closing out a flashy abstract social-feed app on her smartphone and placing it aside next to a plain hardcover book under warm lamp light, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "还有一种陷阱，是身边的环境和信息。如果你身边每天只有抱怨、攀比、鼓吹投机，刷到的全是快速暴富，久了你就会失去耐心，看不上踏实积累。",
+          "highlights": [
+            "身边的环境和信息"
+          ],
+          "pauseAfterMs": 300
+        },
+        {
+          "text": "可真正能改变处境的，从来不是突然出现的运气，而是长期积累的能力、判断力和执行力。",
+          "highlights": [
+            "能力、判断力和执行力"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s27",
+      "image": "scene-27.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, warm daylight medium shot inside a bright modern public library or studio workshop, a young adult taking thoughtful notes across a wooden table while listening earnestly to a grounded 50-year-old master craftsman in plain workwear beside reference books, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "主动改变你的信息环境：少看刺激欲望的内容，多研究真实行业需求，多接触踏实做事的人，同时保留独立判断，不盲目崇拜任何人。",
+          "highlights": [
+            "改变你的信息环境",
+            "独立判断"
+          ],
+          "pauseAfterMs": 300
+        },
+        {
+          "text": "你不需要认识多少厉害的人，但你必须让每天接触的信息，推动你变得更清醒。",
+          "highlights": [
+            "变得更清醒"
+          ],
+          "pauseAfterMs": 360
+        }
+      ]
+    },
+    {
+      "id": "s28",
+      "image": "scene-28.jpg",
+      "motion": "zoom_in",
+      "transition": "soft_wipe",
+      "sfx": "whoosh-short.mp3",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "行动清单 · 01 / 04",
+        "headline": "算清楚真实处境：列出债务、收入、支出与到期日"
+      },
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, crisp three-quarter overhead tabletop shot in bright morning daylight, a young man's hands neatly aligning four plain colored index tabs, an open blank grid ledger, and a black pen on uncluttered natural oak, calm sunlit upper-left area for action card, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "如果今天真的想走出来，别想着一口气改变人生，先做好这四件事。",
+          "highlights": [
+            "先做好这四件事"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "第一件：算清楚真实处境。把债务、收入、必要支出和到期时间全部列出来，看清自己在哪。",
+          "highlights": [
+            "算清楚真实处境"
+          ],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s29",
+      "image": "scene-29.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "行动清单 · 02 / 04",
+        "headline": "保住基本生活与工作现金流，别透支到无法持续"
+      },
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, warm morning medium shot in a cozy modest Chinese home kitchen, a 36-year-old smiling father in casual sweater packing a simple thermos flask and lunch box beside a steaming bowl of noodles before heading to work, uncluttered upper-left cabinet area for action card, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第二件：保住基本生活和收入来源。不要为了急着还钱把维持正常生活的开支压到崩溃，先保证自己能正常生活、持续工作。",
+          "highlights": [
+            "保住基本生活和收入来源"
+          ],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s30",
+      "image": "scene-30.jpg",
+      "motion": "zoom_out",
+      "transition": "crossfade",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "行动清单 · 03 / 04",
+        "headline": "停止制造新问题：不冲动消费、不盲投、不借高息"
+      },
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, sharp close-up in clean morning room light, a woman's decisive hands firmly shutting a dark laptop lid beside a plain black bank card tucked neatly inside a leather wallet on a tidy timber table, minimal upper-left wall for action card, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第三件：停止制造新的问题。不冲动消费，不盲目投资，不借高成本的钱去赌不确定结果。先停止恶化，比急着翻身更重要。",
+          "highlights": [
+            "先停止恶化"
+          ],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s31",
+      "image": "scene-31.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "行动清单 · 04 / 04",
+        "headline": "拆小目标：制定今天就能开始执行的月度计划"
+      },
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, warm evening medium shot at a neat study desk under a focused golden brass lamp, a focused 27-year-old man writing steadily in a clean planner beside a small wooden hourglass and closed plain notebook, uncluttered upper-left wall shadow for action card, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第四件：制定能真正执行的月度计划。这个月减掉哪些开支、学什么技能、交付什么成果？别写空洞大目标，拆小到今天就能开始做。",
+          "highlights": [
+            "拆小到今天就能开始做"
+          ],
+          "pauseAfterMs": 280
+        },
+        {
+          "text": "哪怕每天只拿出一小时学一项技能，哪怕第一个月还没赚到钱，只要在积累真价值，你已经在改变原来的生活模式。",
+          "highlights": [
+            "已经在改变原来的生活模式"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s32",
+      "image": "scene-32.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "sfx": "chime.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, peaceful minimalist still life of a closed cloth-bound planner and fountain pen resting under a warm champagne-gold lamp pool on clean oak, generous deep midnight navy negative space across upper center for featured quote, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.3,
+          "duration": 4.4,
+          "lines": [
+            {
+              "text": "翻身不是喊出来的",
+              "highlights": []
+            },
+            {
+              "text": "是从一个个正确的小决定里一步步做出来的",
+              "highlights": [
+                "一个个正确的小决定"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "记住：翻身不是喊出来的，是从一个个正确的小决定里，一步一步做出来的。",
+          "highlights": [
+            "一个个正确的小决定"
+          ],
+          "pauseAfterMs": 420
+        }
+      ]
+    },
+    {
+      "id": "s33",
+      "image": "scene-33.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, serene early sunrise interior shot inside a bright tidy apartment, warm champagne-gold morning sunbeams pouring through sheer curtains as a composed 34-year-old woman in a crisp beige coat opens the balcony glass door welcoming fresh morning air, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "最后，我想对正在负债的你说几句话。如果现在过得很难，请不要因为欠了钱，就觉得自己这辈子完了。",
+          "highlights": [
+            "不要觉得自己这辈子完了"
+          ],
+          "pauseAfterMs": 280
+        },
+        {
+          "text": "你可能做错过选择，也可能经历过失败，但过去发生的事，不代表你以后只能这样生活。",
+          "highlights": [],
+          "pauseAfterMs": 280
+        }
+      ]
+    },
+    {
+      "id": "s34",
+      "image": "scene-34.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, uplifting eye-level medium shot stepping out of a modest urban apartment building entryway onto a sunlit tree-lined street, a confident 30-something man in a clean dark slate jacket carrying a canvas bag stepping steadily from cool shade into golden morning sunlight, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "别再沉迷于后悔，也别每天幻想突然出现一个人替你解决所有问题。先止住恶化，再恢复收入，慢慢建立新的技能和选择。",
+          "highlights": [
+            "先止住恶化，再恢复收入"
+          ],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s35",
+      "image": "scene-35.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "sfx": "impact-bass-1.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, warm morning portrait on a sunlit plane-tree sidewalk, a poised young adult pausing gently with quiet dignified hope as golden morning light rims their shoulder against calm soft dark foliage shade upper-center for featured closing quote, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.3,
+          "duration": 4.2,
+          "lines": [
+            {
+              "text": "你欠下的是债务",
+              "highlights": []
+            },
+            {
+              "text": "不是对自己整个人生的判决",
+              "highlights": [
+                "整个人生的判决"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "你不需要今天就解决所有债务。你需要的是从今天开始，不再用错误的方式对待自己的未来。",
+          "highlights": [
+            "不再用错误的方式对待未来"
+          ],
+          "pauseAfterMs": 320
+        },
+        {
+          "text": "你欠下的是债务，不是对自己整个人生的判决。",
+          "highlights": [
+            "不是对自己整个人生的判决"
+          ],
+          "pauseAfterMs": 380
+        }
+      ]
+    },
+    {
+      "id": "s36",
+      "image": "scene-36.jpg",
+      "motion": "zoom_out",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, expansive serene pull-back wide shot along a golden sunrise riverside urban promenade, diverse everyday adults—joggers, commuters, young and middle-aged city residents—walking purposefully forward into bright champagne-gold morning light beneath an open wide sky, calm darker lower 22% for subtitles, strictly NO text, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "真正的翻身，不是突然赚到一大笔钱，而是从今天开始，看清问题、控制风险，一步一步重新掌握自己的人生。",
+          "highlights": [
+            "重新掌握自己的人生"
+          ],
+          "pauseAfterMs": 320
+        },
+        {
+          "text": "如果这段话对你有帮助，评论区留下一句话：如果可以重新开始，你最想改变自己的哪一个习惯？",
+          "highlights": [
+            "改变自己的哪一个习惯"
+          ],
+          "pauseAfterMs": 300
+        },
+        {
+          "text": "这里是《认知成长进化论》，看懂世界，洞察人性，进化人生。",
+          "highlights": [
+            "认知成长进化论"
+          ],
+          "pauseAfterMs": 450
+        }
+      ]
+    }
+  ]
+}

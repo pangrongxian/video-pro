@@ -12,6 +12,7 @@
 | 第 4 期 | [工资之外，你急需另一种赚钱的能力](file:///Users/rongxianpang/Desktop/video-pro/topics/s01e04-工资之外，你急需另一种赚钱的能力.md) | 能力变现 · 副业实操 · 职业安全感 | `6m 09.5s (369.47s)` | 真正的职业安全感不是在一家公司待了多少年，而是离开之后还有独立解决他人问题、创造可迁移收入的能力。 | [ep04.mp4](file:///Users/rongxianpang/Desktop/video-pro/episodes/s01e04-income-beyond-salary/ep04.mp4) |
 | 第 5 期 | [如果你现在负债累累，一定要尽早明白这三个道理](file:///Users/rongxianpang/Desktop/video-pro/topics/s01e05-如果你现在负债累累，一定要尽早明白这三个道理.md) | 财富认知 · 负债自救 · 人生主动权 | `8m 28.93s (508.93s)` | 负债时别逃避自救拿回主动权、稳住工作同时建立第二种赚钱能力、远离急着一把翻身的高风险诱惑。 | [output_high.mp4](file:///Users/rongxianpang/Desktop/video-pro/episodes/s01e05-debt-three-truths/output_high.mp4) |
 | 第 6 期 | [为什么你越替别人考虑，越没人替你考虑？](file:///Users/rongxianpang/Desktop/video-pro/topics/s01e06-为什么你越替别人考虑，越没人替你考虑.md) | 人际关系 · 边界意识 · 讨好心理 | `7m 27.85s (447.85s)` | 善良没有错，但没有边界的善良最后往往委屈自己；学会拒绝、表达与观察双向关系，才能既善待世界也善待自己。 | [output_high.mp4](file:///Users/rongxianpang/Desktop/video-pro/episodes/s01e06-over-accommodating-boundaries/output_high.mp4) |
+| 第 7 期 | [成年人的世界，没有人会因为你过得难，就对你手下留情](file:///Users/rongxianpang/Desktop/video-pro/topics/s01e07-成年人的世界，没有人会因为你过得难，就对你手下留情.md) | 现实认知 · 人性洞察 · 个人成长 | `8m 47.33s (527.33s)` | 生活不会因为你很难就暂停，学会面对现实、保护自己、持续增值与重新选择，一点一点拿回主动权。 | [output_high.mp4](file:///Users/rongxianpang/Desktop/video-pro/episodes/s01e07-adult-reality-choices/output_high.mp4) |
 
 ## 二、后续新期归档规范
 

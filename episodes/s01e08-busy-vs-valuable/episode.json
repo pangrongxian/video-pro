@@ -1,0 +1,721 @@
+{
+  "episodeId": "s01e08-busy-vs-valuable",
+  "title": "为什么你干了那么多活，老板还是觉得你不值钱？",
+  "pillar": "职场认知 · 个人价值 · 结果思维 · 职业成长",
+  "styleMode": "cinematic",
+  "resolution": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "brandLogo": "assets/brand/logo.jpg",
+  "tagline": "思想解读 · 看懂世界 · 洞察人性 · 进化人生",
+  "closingCard": {
+    "duration": 3.5,
+    "brandName": "认知成长进化论",
+    "tagline": "看懂世界 · 洞察人性 · 进化人生"
+  },
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "+18%",
+  "pitch": "-4Hz",
+  "maxCaptionChars": 15,
+  "bgm": {
+    "mode": "cinematic_synth",
+    "volume": 0.16,
+    "mood": "low restrained office pressure intro, crisp rhythmic mid momentum in 3 lessons, rising string confidence and clear morning choice resolution"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "image": "scene-01.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "sfx": "impact-bass-1.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, moody medium shot in a dim late-night modern open office, 31-year-old East Asian male office worker with messy short black hair, slight dark circles under tired eyes, wearing a crisp slate-grey shirt with sleeves rolled to the forearms and a dark charcoal vest/blazer over it hunched intensely over dual glowing monitors surrounded by towering neatly piled folders and ceramic coffee mugs while cool night skyline shadows stretch outside dark glass windows, deep ocean navy and cool steel-white monitor contrast, uncluttered dark upper-center space for opening hook title, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "hook",
+          "position": "upper",
+          "startOffset": 0.25,
+          "duration": 3.5,
+          "lines": [
+            {
+              "text": "你干了那么多活",
+              "highlights": []
+            },
+            {
+              "text": "老板还是觉得你不值钱？",
+              "highlights": [
+                "觉得你不值钱"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "你有没有发现一个特别扎心的现实？有些人每天忙得脚不沾地，加班到很晚，什么活都接，什么事都做。",
+          "highlights": [
+            "什么活都接"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "可几年过去了，工资没涨多少，工作却越来越多。",
+          "highlights": [
+            "工作越来越多"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "image": "scene-02.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, wide layered shot in an evening corporate office, two unbothered colleagues in clean casual coats carrying bags walking calmly toward the softly lit glass exit doors in the background while 31-year-old East Asian male office worker with messy short black hair, slight dark circles under tired eyes, wearing a crisp slate-grey shirt with sleeves rolled to the forearms and a dark charcoal vest/blazer over it stays seated deep at his desk under isolated cold overhead tube light surrounded by paper stacks, deep navy and cool grey contrast, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "反过来，有些人看起来没有那么忙，却总能解决关键问题，收入反而比你高。为什么？",
+          "highlights": [
+            "解决关键问题"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "image": "scene-03.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, over-the-shoulder office mid-shot under cold evening overhead light, a crisp middle-aged manager in a dark suit briskly walking past and setting an extra thick plain folder onto an already crowded desk as 31-year-old East Asian male office worker with messy short black hair, slight dark circles under tired eyes, wearing a crisp slate-grey shirt with sleeves rolled to the forearms and a dark charcoal vest/blazer over it glances up with quiet helpless fatigue, deep slate-blue shadows and subtle crimson rim light tension, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "因为职场有一个很现实的逻辑：你付出了多少辛苦，和你创造了多少价值，并不是一回事。",
+          "highlights": [
+            "不是一回事"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "image": "scene-04.jpg",
+      "motion": "hold_breathe",
+      "transition": "dip_black",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, composed medium close-up inside a quiet sunlit-and-slate glass meeting room, 30-year-old East Asian female team lead with sleek shoulder-length dark hair, wearing a dark navy tailored blazer over an understated cream knit top standing calmly beside a clean minimal chart screen presenting one sharp solution point while managers lean forward listening intently, visual contrast against frantic busywork, dark clean upper backdrop for featured quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.35,
+          "duration": 4.4,
+          "lines": [
+            {
+              "text": "你付出了多少辛苦",
+              "highlights": []
+            },
+            {
+              "text": "和你创造了多少价值，并不是一回事",
+              "highlights": [
+                "创造了多少价值"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "你可能一直在证明自己有多能干，却没有让别人真正看见，你到底创造了什么结果。",
+          "highlights": [
+            "创造了什么结果"
+          ],
+          "pauseAfterMs": 240
+        },
+        {
+          "text": "如果你也经常陷入这种困境，今天这三个道理，一定要听进去。",
+          "highlights": [
+            "三个道理"
+          ],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "image": "scene-05.jpg",
+      "motion": "zoom_out",
+      "transition": "crossfade",
+      "sfx": "whoosh-cinematic.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, crisp three-quarter high-angle shot in a standardized corporate office row during flat overcast daylight, a young employee mechanically checking off uniform paper checklist sheets beside an overflowing inbox basket without lifting his head, cool slate-grey repetition, clean uncluttered upper-left wall space for chapter card, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "第一件事 · 结果思维",
+        "headline": "不要只完成任务，要学会解决问题"
+      },
+      "lines": [
+        {
+          "text": "第一件事：不要只完成任务，要学会解决问题。",
+          "highlights": [
+            "学会解决问题"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "很多人上班脑子里只有一件事：领导交代什么就做什么，做完了就等着下一项任务。",
+          "highlights": [
+            "等着下一项任务"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "image": "scene-06.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, daytime office mid-shot in cool neutral light, an ordinary 27-year-old male sales rep in a white button-down shirt holding a phone to his ear while mindlessly tapping a pen down a clean contact stack watching a plain wall clock tick toward evening, mechanical routine contrast, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "但你有没有想过，同样一份工作，不同的人做出来的价值可能完全不一样？",
+          "highlights": [
+            "价值完全不一样"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "举个例子：两个销售每天都在联系客户。第一个人每天打电话、发消息、整理名单，下班之前把领导安排的任务全部完成。",
+          "highlights": [
+            "把任务全部完成"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "image": "scene-07.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, candid mid-shot across a bright modern consultation table, a hesitant 38-year-old male buyer furrowing his brow while gesturing uncertainly over plain unlabelled specification folders as 33-year-old East Asian male sales consultant with neat parted dark hair, slim rectangular glasses, wearing a clean charcoal tailored jacket over a muted light-blue shirt watches carefully and leans in listening rather than pushing a pitch, balanced cool slate and warm daylight, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第二个人也在联系客户，但他会多想一步：为什么客户总是在最后一步犹豫？是价格问题？是产品介绍不够清楚？还是售后顾虑没有解决？",
+          "highlights": [
+            "为什么客户总是犹豫"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "image": "scene-08.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, focused medium close-up at a clean glass desk window, 33-year-old East Asian male sales consultant with neat parted dark hair, slim rectangular glasses, wearing a clean charcoal tailored jacket over a muted light-blue shirt earnestly sorting client feedback index cards into three distinct clean visual groups and annotating clean blank mind-map blocks in an open notebook, shift from cool uncertainty to sharp analytical focus, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "于是，他开始整理客户反馈，分析客户真正关心的问题，调整沟通方式，帮助团队减少无效沟通。",
+          "highlights": [
+            "减少无效沟通"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "image": "scene-09.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, constructive afternoon meeting booth mid-shot, 33-year-old East Asian male sales consultant with neat parted dark hair, slim rectangular glasses, wearing a clean charcoal tailored jacket over a muted light-blue shirt and 30-year-old East Asian female team lead with sleek shoulder-length dark hair, wearing a dark navy tailored blazer over an understated cream knit top leaning thoughtfully together over crisp visual comparison flow sheets and clean tablet wireframes, refining a simpler customer explanation approach with energized natural teamwork, subtle tech-blue screen glow and warm champagne lamp light, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "你看，两个人都在工作，但一个只是在完成任务，另一个在改善结果。",
+          "highlights": [
+            "在改善结果"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "image": "scene-10.jpg",
+      "motion": "zoom_out",
+      "transition": "dip_black",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, warm realistic sunlit glass office lobby shot, the 38-year-old buyer smiling with genuine relief while shaking hands firmly with 33-year-old East Asian male sales consultant with neat parted dark hair, slim rectangular glasses, wearing a clean charcoal tailored jacket over a muted light-blue shirt across clean closed proposal folders, natural golden afternoon light illuminating their mutual trust, clean upper space kept clear for featured quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.35,
+          "duration": 4.8,
+          "lines": [
+            {
+              "text": "公司需要的不是把任务做完的人",
+              "highlights": []
+            },
+            {
+              "text": "而是能让事情变得更好的人",
+              "highlights": [
+                "让事情变得更好"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "公司真正需要的，不只是一个把任务做完的人，而是一个能让事情变得更好的人。",
+          "highlights": [
+            "让事情变得更好"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "所以从今天开始，不要只问自己今天做完了多少件事，还要问自己：我解决了什么问题？有没有让效率更高、客户更满意、团队少走弯路？这是走向解决问题的人最重要的一步。",
+          "highlights": [
+            "解决了什么问题"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "image": "scene-11.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "sfx": "whoosh-short.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, candid hallway mid-shot outside an office glass partition, 29-year-old East Asian male specialist with clean short dark hair, wearing an understated navy fine-knit sweater over a collared shirt standing slightly hunched clutching an unorganized thick notebook while giving a vague awkward verbal update to a skeptical senior manager checking his wristwatch, muted cool grey and subtle crimson tension, clean upper-left space for chapter card, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "第二件事 · 价值传递",
+        "headline": "埋头做事不够，还要让结果被看见"
+      },
+      "lines": [
+        {
+          "text": "第二件事：埋头做事不够，还要让结果被看见。",
+          "highlights": [
+            "让结果被看见"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "还有一种人特别容易在职场吃亏：能力不差，也做了很多事，但不懂得表达成果。领导问起来只会说：联系了很多客户，工作基本完成了。",
+          "highlights": [
+            "不懂得表达成果"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "image": "scene-12.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, crisp close-up over a clean warm-lit oak office desk, deliberate human hands typing smoothly on a dark keyboard while clean sleek laptop bars show distinct colored geometric progress blocks (no letters or numbers!) beside crisp handwritten summary diagrams in a notebook, composed structured clarity, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "但这句话，别人很难判断你到底做出了什么成绩。",
+          "highlights": [
+            "很难判断成绩"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "换一种表达方式：今天联系了三十个客户，其中八个有明确意向，主要顾虑集中在价格和售后，我已经整理出共性问题，准备调整下一轮跟进方案。",
+          "highlights": [
+            "整理出共性问题"
+          ],
+          "pauseAfterMs": 280
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "image": "scene-13.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, poised wide-medium shot inside a modern conference room, 29-year-old East Asian male specialist with clean short dark hair, wearing an understated navy fine-knit sweater over a collared shirt standing upright with calm relaxed confidence presenting three crisp clean visual chart blocks on a glass display monitor while team leads lean in attentively taking structured notes, cool tech-blue glow balanced with subtle champagne daylight, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "你看，事情还是那些事情，但第二种表达，让别人清楚地知道：你做了什么、发现了什么、取得了什么进展、下一步准备怎么做。",
+          "highlights": [
+            "清楚知道进展"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "image": "scene-14.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, positive constructive mid-shot around the conference table, the middle-aged manager nodding approvingly and pointing toward one section of an open unlabelled plan folder as 29-year-old East Asian male specialist with clean short dark hair, wearing an understated navy fine-knit sweater over a collared shirt and another teammate discuss clear next action steps, warm neutral lighting, clean dark upper space for featured quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.3,
+          "duration": 4.6,
+          "lines": [
+            {
+              "text": "埋头做事是能力",
+              "highlights": []
+            },
+            {
+              "text": "让别人看见结果，是另一种职场能力",
+              "highlights": [
+                "让别人看见结果"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "这不是邀功，更不是包装自己，而是让真实的工作成果得到准确传递。",
+          "highlights": [
+            "准确传递成果"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "埋头做事是能力，让别人看见结果，是另一种重要的职场能力。",
+          "highlights": [
+            "让别人看见结果"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "image": "scene-15.jpg",
+      "motion": "zoom_out",
+      "transition": "dip_black",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, atmospheric side-profile medium shot beside tall modern office windows at late afternoon sunset, 29-year-old East Asian male specialist with clean short dark hair, wearing an understated navy fine-knit sweater over a collared shirt standing calmly holding his slim notebook looking out toward a crisp city skyline bathed in slate-blue and faint golden horizon glow, grounded professional clarity, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "记住，不要只汇报自己有多辛苦，要学会汇报自己解决了什么问题，带来了什么变化。",
+          "highlights": [
+            "带来了什么变化"
+          ],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "image": "scene-16.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "sfx": "impact-bass-1.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, low-angle wide architectural shot inside a towering corporate glass lobby at dusk, 31-year-old East Asian male office worker with messy short black hair, slight dark circles under tired eyes, wearing a crisp slate-grey shirt with sleeves rolled to the forearms and a dark charcoal vest/blazer over it standing small near turning glass exit doors surrounded by identical dark silhouettes hurrying out, deep ocean navy mood conveying replaceable routine unless one builds transferable value, uncluttered upper-left wall for chapter card, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "第三件事 · 底气来源",
+        "headline": "不要把自己变成只能靠加班赚钱的人"
+      },
+      "lines": [
+        {
+          "text": "第三件事，可能比前面两点更加重要：不要把自己变成只能靠加班赚钱的人。",
+          "highlights": [
+            "不只靠加班赚钱"
+          ],
+          "pauseAfterMs": 240
+        },
+        {
+          "text": "你有没有想过：如果明天离开现在这家公司，你还能靠什么获得收入？如果每天做的事换个人也能接手，经验只能在当前岗位使用，你就会很容易陷入被动。",
+          "highlights": [
+            "很容易陷入被动"
+          ],
+          "pauseAfterMs": 280
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "image": "scene-17.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, sharp modern creative studio mid-shot in balanced cool daylight and warm lamp accent, 28-year-old East Asian female operations specialist with hair tied back in a loose low ponytail, wearing a smart olive-charcoal casual blazer analyzing clean visual flow-waves and audience conversion node diagrams on a crisp wide monitor while writing concise insight cards in her notebook, professional skill depth, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "真正有底气的人，不是每天把自己累到极限，而是在工作中不断积累可以带走的能力。",
+          "highlights": [
+            "积累可以带走的能力"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "做运营，不要只会发布内容，还要理解流量、用户和转化。",
+          "highlights": [
+            "流量、用户和转化"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "image": "scene-18.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, grounded mid-shot across a sunlit modern glass meeting table, 33-year-old East Asian male sales consultant with neat parted dark hair, slim rectangular glasses, wearing a clean charcoal tailored jacket over a muted light-blue shirt calmly gesturing while leading an assured value negotiation with two composed business clients across clean unlabelled portfolio folders, warm daylight and deep navy suit contrast, authentic senior capability, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "做销售，不要只会打电话，还要学会客户开发、沟通谈判和成交维护。",
+          "highlights": [
+            "开发、谈判和成交维护"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "image": "scene-19.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, bright collaborative modern office workspace mid-shot, 35-year-old East Asian male admin coordinator with composed features, wearing a muted charcoal knit cardigan and neat dark trousers mapping out clean streamlined workflow steps on a glass table board alongside two smiling cross-department colleagues holding tablets and folders, natural warm light and cool neutral depth, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "做行政，不要只会处理杂事，还要懂流程优化、数据管理和跨部门协调。这些能力，才是你离开一家公司的时候，依然能够带走的东西。",
+          "highlights": [
+            "依然能够带走的东西"
+          ],
+          "pauseAfterMs": 280
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "image": "scene-20.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, understated close-medium shot inside a quiet grey-and-amber evening workspace, 30-year-old East Asian female team lead with sleek shoulder-length dark hair, wearing a dark navy tailored blazer over an understated cream knit top seated calmly over an unlabelled closed envelope and pen looking thoughtfully out toward blurred city dusk lights, sober realism acknowledging company limits while staying self-reliant, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "当然，不是所有努力都能立刻换来加薪，薪酬还受到公司制度、岗位市场和经营状况等因素影响。但你至少要让自己越来越有选择权，而不是被动等待别人给你机会。",
+          "highlights": [
+            "越来越有选择权"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "image": "scene-21.jpg",
+      "motion": "zoom_out",
+      "transition": "dip_black",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, crisp uplifting early-morning wide shot outside a tall modern glass corporate tower, 31-year-old East Asian male office worker with messy short black hair, slight dark circles under tired eyes, wearing a crisp slate-grey shirt with sleeves rolled to the forearms and a dark charcoal vest/blazer over it stepping confidently out onto sunlit plaza paving stones carrying a structured leather work bag as warm golden sunrise cuts across cool slate buildings, generous bright upper sky for featured quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.35,
+          "duration": 4.8,
+          "lines": [
+            {
+              "text": "工作可以给你工资，但让你有底气的",
+              "highlights": []
+            },
+            {
+              "text": "是离开这里，你依然有能力解决问题",
+              "highlights": [
+                "依然有能力解决问题"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "工作可以给你工资，但真正让你有底气的，是离开这家公司，你依然有能力解决问题。",
+          "highlights": [
+            "依然有能力解决问题"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "image": "scene-22.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "sfx": "whoosh-short.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, quiet golden desk-lamp mid-shot in a tidy home study at night, 31-year-old East Asian male office worker with messy short black hair, slight dark circles under tired eyes, wearing a crisp slate-grey shirt with sleeves rolled to the forearms and a dark charcoal vest/blazer over it seated comfortably without his blazer sleeves rolled writing steadily across three clean neatly divided sections in an open unlabelled journal, calm self-reflection and growing resolve, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "下班三问 · 价值复盘",
+        "headline": "解决问题 / 可证明结果 / 可带走的能力"
+      },
+      "lines": [
+        {
+          "text": "最后，给你一个非常简单的行动。今天下班以后，认真回答自己三个问题：",
+          "highlights": [
+            "三个问题"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "第一，我现在的工作，到底解决了什么实际问题？第二，我做出的结果，有没有办法用数据、案例或者具体成果证明？第三，如果离开现在的公司，我还有什么能力是别人愿意付费的？",
+          "highlights": [
+            "数据、案例或成果证明"
+          ],
+          "pauseAfterMs": 280
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "image": "scene-23.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, intimate macro close-up under warm amber lamp glow on a tidy wooden desk, focused adult hands turning cleanly folded cardstock pages beside a matte black laptop and metal fountain pen, visual calm replacing reactive overtime hurry, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "如果这三个问题你一个都回答不上来，那就不要再只是埋头加班了，试着从现在开始改变自己的工作方式。",
+          "highlights": [
+            "改变工作方式"
+          ],
+          "pauseAfterMs": 240
+        },
+        {
+          "text": "先学会解决问题，再学会表达结果，最后持续积累真正属于自己的能力。",
+          "highlights": [
+            "持续积累能力"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "image": "scene-24.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, composed medium shot at a neat sunlit office desk at dawn-to-morning light, 31-year-old East Asian male office worker with messy short black hair, slight dark circles under tired eyes, wearing a crisp slate-grey shirt with sleeves rolled to the forearms and a dark charcoal vest/blazer over it cleanly stacking his portfolio folder and smoothly closing his laptop lid with quiet purposeful dignity, warm champagne sunlight illuminating the room, clear upper space for featured quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.3,
+          "duration": 4.4,
+          "lines": [
+            {
+              "text": "不要只做一个每天忙得不可开交的人",
+              "highlights": [
+                "忙得不可开交"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "如果你的价值已经有了结果和证据，但公司长期无法提供合理的回报，也不要只会抱怨：可以争取更合理的薪酬，也可以寻找更适合自己的平台。",
+          "highlights": [
+            "寻找更适合的平台"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "不要只做一个每天忙得不可开交的人。",
+          "highlights": [
+            "忙得不可开交"
+          ],
+          "pauseAfterMs": 280
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "image": "scene-25.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, uplifting sunlit avenue mid-shot in crisp morning air, 31-year-old East Asian male office worker with messy short black hair, slight dark circles under tired eyes, wearing a crisp slate-grey shirt with sleeves rolled to the forearms and a dark charcoal vest/blazer over it striding calmly forward beside warm golden tree-lined urban glass storefronts wearing a tailored charcoal coat looking steadily ahead with quiet confidence, clean warm upper sky space for thesis quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "thesis",
+          "position": "upper",
+          "startOffset": 0.3,
+          "duration": 4.2,
+          "lines": [
+            {
+              "text": "做一个能解决问题、拿出结果的人",
+              "highlights": []
+            },
+            {
+              "text": "让自己真正拥有人生选择权",
+              "highlights": [
+                "拥有选择权"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "要做一个能够解决问题、拿出结果，并且让自己拥有选择权的人。",
+          "highlights": [
+            "拥有选择权"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s26",
+      "image": "scene-26.jpg",
+      "motion": "zoom_out",
+      "transition": "crossfade",
+      "sfx": "chime.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, expansive cinematic sunrise pull-back wide shot down a grand open tree-lined city plaza bathed in warm champagne-gold morning sunlight, diverse composed professionals walking purposefully into bright wide open space beneath clear warm amber sky, wide quiet upper space for closing quote and brand card, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "closing",
+          "position": "upper",
+          "startOffset": 0.35,
+          "duration": 4.2,
+          "lines": [
+            {
+              "text": "看懂世界 · 洞察人性 · 进化人生",
+              "highlights": [
+                "进化人生"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "如果你也有过明明干得最多，却总觉得自己不被重视的经历，评论区留下两个字：懂了。也欢迎说说，你觉得职场上最重要的，到底是能力，还是结果？",
+          "highlights": [
+            "评论区留下两个字：懂了"
+          ],
+          "pauseAfterMs": 300
+        },
+        {
+          "text": "这里是《认知成长进化论》，看懂世界，洞察人性，进化人生。",
+          "highlights": [
+            "认知成长进化论"
+          ],
+          "pauseAfterMs": 450
+        }
+      ]
+    }
+  ]
+}

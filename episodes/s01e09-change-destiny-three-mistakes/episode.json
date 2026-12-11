@@ -1,0 +1,777 @@
+{
+  "episodeId": "s01e09-change-destiny-three-mistakes",
+  "title": "普通人想改变命运，千万别再犯这三个错误",
+  "pillar": "个人成长 · 风险控制 · 长期主义 · 能力沉淀",
+  "styleMode": "cinematic",
+  "resolution": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "brandLogo": "assets/brand/logo.jpg",
+  "tagline": "思想解读 · 看懂世界 · 洞察人性 · 进化人生",
+  "closingCard": {
+    "duration": 3.5,
+    "brandName": "认知成长进化论",
+    "tagline": "看懂世界 · 洞察人性 · 进化人生"
+  },
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "+18%",
+  "pitch": "-4Hz",
+  "maxCaptionChars": 15,
+  "bgm": {
+    "mode": "cinematic_synth",
+    "volume": 0.16,
+    "mood": "low restrained searching piano intro, cautious warning beat in mistake 1, driving pace in mistake 2, steady deep string grounding in mistake 3, bright hopeful morning resolve"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "image": "scene-01.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "sfx": "impact-bass-1.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, moody evening corporate office shot, 32-year-old East Asian ordinary working man with neat short black hair, slight fatigue around the eyes, wearing a muted charcoal jacket over a simple grey crew-neck sweater seated quietly at an ordinary workstation working through repetitive paper checklists under cool blue overhead lighting while a quiet night skyline stands outside dark windows, deep ocean navy mood, uncluttered dark upper-center for hook title, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "hook",
+          "position": "upper",
+          "startOffset": 0.25,
+          "duration": 3.8,
+          "lines": [
+            {
+              "text": "工作了十年，生活还是老样子",
+              "highlights": []
+            },
+            {
+              "text": "问题往往不是缺少机会",
+              "highlights": [
+                "不是缺少机会"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "你有没有发现一个特别扎心的现实？有些人工作了十年，生活还是老样子。工资没涨多少，存款没多少，能力也没有真正提升。",
+          "highlights": [
+            "生活还是老样子"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "每天都在喊着要改变命运，可一年又一年过去了，生活还是没有什么变化。",
+          "highlights": [
+            "生活还是没有变化"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "image": "scene-02.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, dim evening apartment bedroom scene, 32-year-old East Asian ordinary working man with neat short black hair, slight fatigue around the eyes, wearing a muted charcoal jacket over a simple grey crew-neck sweater sitting thoughtfully on the edge of a plain desk chair looking toward distant rainy city lights outside the window beside an unlit desk lamp and simple mug, cool slate-grey and deep ocean navy contrast, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "为什么？不是因为普通人没有机会，而是很多人从一开始，就用错了改变命运的方法。",
+          "highlights": [
+            "用错了改变命运的方法"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "image": "scene-03.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, dim late-night sofa close-medium shot, 28-year-old East Asian young adult wearing a casual olive overshirt over a white tee, restless eager expression leaning forward intently scrolling glowing blurred bright blocks on a smartphone while scattered paper flyers and unopened reference notebooks lie beside him on the coffee table, cool navy shadows with faint crimson warning glow, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "你是不是也这样？看到别人做自媒体赚钱，马上想辞职做自媒体；看到别人开店赚钱，又想拿钱去开店；看到别人做副业赚到了钱，自己也恨不得马上跟着干。",
+          "highlights": [
+            "马上跟着干"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "image": "scene-04.jpg",
+      "motion": "hold_breathe",
+      "transition": "dip_black",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, wide architectural evening city intersection shot, 28-year-old East Asian young adult wearing a casual olive overshirt over a white tee, restless eager expression standing near a damp crosswalk beneath flickering streetlamps looking skeptically across three diverging urban storefront avenues carrying only a half-empty tote bag, quiet uncluttered dark night sky upper space for core quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.4,
+          "duration": 4.8,
+          "lines": [
+            {
+              "text": "普通人想改变命运，最重要的不是抓住多少机会",
+              "highlights": [
+                "不是抓住多少机会"
+              ]
+            },
+            {
+              "text": "而是千万别犯这三个错误",
+              "highlights": [
+                "别犯这三个错误"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "折腾来，折腾去，最后钱花了不少，时间浪费了不少，真正留下来的东西却没有多少。",
+          "highlights": [
+            "真正留下来的没有多少"
+          ],
+          "pauseAfterMs": 240
+        },
+        {
+          "text": "今天我想告诉你：普通人想改变命运，最重要的不是抓住多少机会，而是千万别犯这三个错误。",
+          "highlights": [
+            "千万别犯这三个错误"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "image": "scene-05.jpg",
+      "motion": "zoom_out",
+      "transition": "crossfade",
+      "sfx": "whoosh-cinematic.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, close-medium late-night study shot, 28-year-old East Asian young adult wearing a casual olive overshirt over a white tee, restless eager expression staring eagerly at bright abstract upward bar graphics on a laptop screen in dark navy shadows with subtle crimson rim light tension on his face, visual sense of impatient temptation, uncluttered upper-left space for chapter card, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "错误 01 / 03｜急功近利",
+        "headline": "总想着快速翻身，却不愿意慢慢积累"
+      },
+      "lines": [
+        {
+          "text": "第一个错误：总想着快速翻身，却不愿意接受慢慢积累。",
+          "highlights": [
+            "不愿意接受慢慢积累"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "很多人为什么一直改变不了自己的生活？因为太着急了。恨不得今天找到一个项目，明天就能赚钱，下个月就能辞职，半年以后彻底翻身。",
+          "highlights": [
+            "太着急了"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "image": "scene-06.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, moody evening table close-up, a hesitant man's hand pulling back slowly from a dimmed smartphone beside scattered blank paper receipts and an empty wallet in cold blue-grey lighting with muted crimson highlight, subtle cautionary tone, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "兄弟，你要明白一件事：越是想快速翻身，越容易被别人利用你的急切。",
+          "highlights": [
+            "越容易被利用急切"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "网上有人说，做这个项目月入几万，你心动了；有人说跟着他做轻轻松松就能赚钱，你又相信了。结果呢？钱还没赚到，先交了一堆学费。",
+          "highlights": [
+            "先交了一堆学费"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "image": "scene-07.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, restrained warm-and-cool midnight kitchen table medium shot, 32-year-old East Asian ordinary working man with neat short black hair, slight fatigue around the eyes, wearing a muted charcoal jacket over a simple grey crew-neck sweater calmly sorting folded plain household bill envelopes and writing clean budget lines in a spiral notebook next to an understated mug, grounded risk awareness, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "你真正应该做的，不是把所有希望押在一次机会里，而是先控制风险。",
+          "highlights": [
+            "先控制风险"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "image": "scene-08.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, composed evening studio apartment mid-shot, 30-year-old East Asian female local creator/freelancer with hair tied in a neat low bun, wearing an understated dark slate utility coat and practical crossbody bag having returned from work gently hanging up her commuter bag while sitting beneath a warm amber desk lamp opening a neat laptop to outline a practical sample service plan, calm disciplined hope, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "比如你现在有一份工作，想尝试副业。别一上来就辞职，别借钱投资，更别把全部积蓄砸进去。先利用下班时间，验证有没有真实需求，有没有人愿意为你的产品和服务付钱。",
+          "highlights": [
+            "先验证真实需求"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "image": "scene-09.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, grounded natural daylight mid-shot inside a small neighborhood storefront cafe, 30-year-old East Asian female local creator/freelancer with hair tied in a neat low bun, wearing an understated dark slate utility coat and practical crossbody bag calmly showing clean printed visual layout cards to a friendly local shop owner nodding constructively across a wooden counter, real-world validation, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "先拿到第一个客户，再想怎么拿到第二个、第三个。先证明这件事能跑通，再考虑扩大规模。",
+          "highlights": [
+            "证明能跑通"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "image": "scene-10.jpg",
+      "motion": "hold_breathe",
+      "transition": "dip_black",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, crisp evening urban sidewalk mid-wide shot, 30-year-old East Asian female local creator/freelancer with hair tied in a neat low bun, wearing an understated dark slate utility coat and practical crossbody bag walking calmly and steadily forward past warm softly lit small shops carrying her canvas work satchel with composed unhurried poise, quiet dark evening sky upper area kept clear for featured quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.35,
+          "duration": 5.0,
+          "lines": [
+            {
+              "text": "普通人最大的底气，不是敢赌",
+              "highlights": []
+            },
+            {
+              "text": "而是输得起，还能继续走下去",
+              "highlights": [
+                "输得起，还能继续走下去"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "记住，普通人最大的底气，不是敢赌，而是输得起，还能继续走下去。",
+          "highlights": [
+            "输得起，还能继续走下去"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "改变命运不是一场赌博。你要做的是让自己拥有更多机会，而不是一次失误就失去重新开始的能力。",
+          "highlights": [
+            "改变命运不是赌博"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "image": "scene-11.jpg",
+      "motion": "zoom_out",
+      "transition": "crossfade",
+      "sfx": "whoosh-short.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, overhead three-quarter view of a cluttered wooden desk in cool evening light, stacked unrelated notebooks, tangled cables, and half-finished index cards scattered everywhere beside 28-year-old East Asian young adult wearing a casual olive overshirt over a white tee, restless eager expression rubbing his temples in distracted frustration, uncluttered upper-left area for chapter card, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "错误 02 / 03｜频繁换道",
+        "headline": "方向换得太频繁，永远在重新开始"
+      },
+      "lines": [
+        {
+          "text": "第二个错误：方向换得太频繁，永远在重新开始。这可能是普通人最容易犯的错误。",
+          "highlights": [
+            "永远在重新开始"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "今天觉得短视频赚钱研究三天，明天觉得直播带货赚钱又研究五天，后天看到别人做跨境电商赚钱马上又换方向。",
+          "highlights": [
+            "三天五天换方向"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "image": "scene-12.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, tight medium shot in blue screen glow, 28-year-old East Asian young adult wearing a casual olive overshirt over a white tee, restless eager expression seated awkwardly between an open tablet showing blurred video blocks, a laptop displaying blurred grid tabs, and a phone in his hand—looking busy yet scattered, cool grey-blue tone, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "每个方向都了解一点，每个项目都研究一点。看起来每天都在学习、都在寻找机会，实际上呢？你根本没有真正做成过一件事。",
+          "highlights": [
+            "没有做成过一件事"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "image": "scene-13.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, quiet desaturated apartment wide shot, a distracted young adult staring blankly at three mismatched unfinished equipment boxes on the floor (a cheap ring light, shipping tape, and scattered blank books) symbolizing frequent restarts with zero completion, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "我给你举个例子：假设有两个人都想通过互联网增加收入。第一个人每个月换一个方向：这个月短视频，下个月电商，再下个月AI工具。",
+          "highlights": [
+            "每个月换一个方向"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "一年下来，收藏了几百个教程、关注了几百个博主，什么都懂一点，却没有真正服务过几个客户。",
+          "highlights": [
+            "什么都懂一点"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "image": "scene-14.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, authentic natural daylight shot inside a cozy neighborhood tea or bakery shop, 30-year-old East Asian female local creator/freelancer with hair tied in a neat low bun, wearing an understated dark slate utility coat and practical crossbody bag carefully framing a tabletop pastry shot on a compact camera stabilized on a small tripod while the smiling baker watches from behind the counter, focused craft, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第二个人呢？他也没有什么特殊资源，但他选定了一个具体方向，比如帮本地商家制作短视频内容。第一个月学习拍摄和剪辑，找到第一家愿意尝试的商家；",
+          "highlights": [
+            "选定具体方向"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "image": "scene-15.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, warm golden-lit evening studio desk medium shot, 30-year-old East Asian female local creator/freelancer with hair tied in a neat low bun, wearing an understated dark slate utility coat and practical crossbody bag editing clean visual timeline clips on her laptop alongside neat handwritten sequence cards on her desk, focused iterative mastery with subtle champagne-gold desk lamp light, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "第二个月研究怎么让视频更吸引顾客；第三个月开始分析播放、咨询和到店情况。做得不好就调整，客户有反馈就优化。",
+          "highlights": [
+            "有反馈就优化"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "image": "scene-16.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, confident sunlit afternoon cafe table mid-shot, 30-year-old East Asian female local creator/freelancer with hair tied in a neat low bun, wearing an understated dark slate utility coat and practical crossbody bag clearly walking a pleased local shop manager through a crisp physical portfolio tablet and clean folder, mutual professional trust and capability contrast, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "慢慢地，他知道什么样的内容有效，什么样的商家需要服务，怎么报价，怎么交付。你看，两个人都花了时间，但一个在不断寻找新机会，另一个在不断提高解决问题的能力。",
+          "highlights": [
+            "提高解决问题的能力"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "image": "scene-17.jpg",
+      "motion": "hold_breathe",
+      "transition": "dip_black",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, crisp architectural negative-space shot in calm morning window light, 30-year-old East Asian female local creator/freelancer with hair tied in a neat low bun, wearing an understated dark slate utility coat and practical crossbody bag standing composed at the start of a long straight sunlit wooden corridor holding a clean work portfolio looking steadily forward without glancing backward, open uncluttered upper wall space for featured quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.35,
+          "duration": 4.8,
+          "lines": [
+            {
+              "text": "方向可以调整",
+              "highlights": []
+            },
+            {
+              "text": "但不能永远停留在选择方向的阶段",
+              "highlights": [
+                "不能永远停留选择阶段"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "当然，这不代表选定方向后绝对不能调整，市场没需求或不适合该调就调，但不能因三天没结果就否定方向。方向可以调整，但不能永远停留在选择方向的阶段。",
+          "highlights": [
+            "不能停留在选择阶段"
+          ],
+          "pauseAfterMs": 260
+        },
+        {
+          "text": "找到有真实需求、能持续验证的领域，认真做出一轮结果，别今天挖一口井，明天又换地方。",
+          "highlights": [
+            "做出一轮结果"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "image": "scene-18.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "sfx": "whoosh-cinematic.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, atmospheric split-depth office hallway wide shot, 32-year-old East Asian ordinary working man with neat short black hair, slight fatigue around the eyes, wearing a muted charcoal jacket over a simple grey crew-neck sweater sitting slumped repeating identical routine forms in cool shadows on one side while a calm prepared specialist walks briskly past toward a bright glass studio carrying organized project dossiers on the other, clean upper-left corner for chapter card, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "错误 03 / 03｜浅尝辄止",
+        "headline": "什么都做一点，却没有一样真正属于自己"
+      },
+      "lines": [
+        {
+          "text": "第三个错误：什么都做一点，却没有一样东西真正属于自己。这一点才是最容易拉开差距的地方。",
+          "highlights": [
+            "真正属于自己"
+          ],
+          "pauseAfterMs": 220
+        },
+        {
+          "text": "为什么有些人工作几年能力越来越强、机会越来越多，而有些人工作十几年只剩年纪增长？区别在于：一个在积累能力，一个只在重复消耗时间。",
+          "highlights": [
+            "积累能力 vs 消耗时间"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "image": "scene-19.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, reflective close-medium shot inside a quiet slate-blue evening room, 32-year-old East Asian ordinary working man with neat short black hair, slight fatigue around the eyes, wearing a muted charcoal jacket over a simple grey crew-neck sweater looking calmly over three clean blank index folders resting beside a closed laptop and stack of unlabelled books, sober self-assessment mood, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "你每天上班做了很多重复的事，有没有让你变得更强？你做副业接触了很多项目，有没有积累客户、经验、作品和口碑？你学了很多知识，有没有变成解决问题的真本事？这些才是关键。",
+          "highlights": [
+            "变成解决问题的真本事"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "image": "scene-20.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, crisp modern home-studio medium shot in warm evening lamp light, 30-year-old East Asian female local creator/freelancer with hair tied in a neat low bun, wearing an understated dark slate utility coat and practical crossbody bag filming and reviewing cohesive storyboard panels stacked chronologically along a pegboard wall showing gradual evolution and steady craft, warm champagne-gold lighting edge, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "举个例子：如果想做内容，别今天研究情感明天财经后天搞笑，选一个真正理解的领域认真做几十条内容，不断复盘播放、收藏与表达方式。",
+          "highlights": [
+            "认真做几十条内容"
+          ],
+          "pauseAfterMs": 240
+        },
+        {
+          "text": "留下的不只是视频，还有你的表达能力、判断力、用户理解与清晰定位。",
+          "highlights": [
+            "沉淀表达与定位"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "image": "scene-21.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, realistic warm daylight mid-shot inside a tidy glass meeting lounge, 34-year-old East Asian male sales/specialist in a dark navy knit blazer over a light shirt, focused and methodical warmly conversing across a sleek tea tray with a returning business client holding clean project binders, understated authentic trust, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "做销售也是一样，不要只想着卖出一单，要积累客户资源、沟通经验、成交方法和长期信任。",
+          "highlights": [
+            "积累信任与方法"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "image": "scene-22.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, focused medium close-up in a contemporary tech office, 36-year-old East Asian senior technical specialist with slim rectangular glasses and composed demeanor, wearing a neat charcoal button-down shirt calmly analyzing complex modular architecture diagrams across crisp glowing screens while explaining an integrated business workflow clearly beside a clean notebook, deep navy and tech-blue glow, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "做技术也是一样，不要只满足于完成眼前的任务，要让自己越来越懂业务，越来越能解决复杂问题。",
+          "highlights": [
+            "解决复杂问题"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "image": "scene-23.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, warm sunlit desk close-up of crisp organized binders stacked chronologically beside thoughtful adult hands recording clean structured process notes in a leather journal, quiet visual warmth of cumulative mastery, uncluttered upper backdrop for featured quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.35,
+          "duration": 5.0,
+          "lines": [
+            {
+              "text": "真正有价值的积累",
+              "highlights": []
+            },
+            {
+              "text": "是今天的事，让明天的自己更有能力",
+              "highlights": [
+                "让明天的自己更有能力"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "真正有价值的积累，是今天做的事情，能够让明天的自己变得更有能力。",
+          "highlights": [
+            "让明天的自己更有能力"
+          ],
+          "pauseAfterMs": 240
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "image": "scene-24.jpg",
+      "motion": "zoom_out",
+      "transition": "dip_black",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, reassuring golden-lit office shelf mid-shot, 32-year-old East Asian ordinary working man with neat short black hair, slight fatigue around the eyes, wearing a muted charcoal jacket over a simple grey crew-neck sweater neatly placing a completed project binder beside a row of uniform organized work portfolios under warm late-afternoon window glow, sense of steady time invested not wasted, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "你做过的事情要留下经验，解决过的问题要沉淀方法，服务过的客户要积累信任，时间才不会白白流走。",
+          "highlights": [
+            "时间不白流"
+          ],
+          "pauseAfterMs": 300
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "image": "scene-25.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "sfx": "whoosh-short.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, clear warm golden-lamp desk shot at dusk, 32-year-old East Asian ordinary working man with neat short black hair, slight fatigue around the eyes, wearing a muted charcoal jacket over a simple grey crew-neck sweater seated calmly opening a tidy notebook divided cleanly into three unlabelled numbered sections beside a ceramic teacup, transition from scattered anxiety to focused resolution, uncluttered upper-left space for chapter card, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "overlay": {
+        "type": "stat_card",
+        "kicker": "今晚三问 · 破局行动",
+        "headline": "控风险 / 定方向 / 抓真需求低成本验证"
+      },
+      "lines": [
+        {
+          "text": "说到这里你应该明白了：普通人改变命运不是到处找风口，而是先做到三件事：第一控制风险，不把自己逼进绝境；第二选定方向，不永远从零开始；第三持续积累，让能力、经验、客户与成果一点点沉淀下来。",
+          "highlights": [
+            "控风险、定方向、持续积累"
+          ],
+          "pauseAfterMs": 280
+        }
+      ]
+    },
+    {
+      "id": "s26",
+      "image": "scene-26.jpg",
+      "motion": "zoom_in",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, crisp close-up inside a calm warm evening apartment, steady human hands holding a glowing sleek smartphone with clean blurred checklist blocks next to a fountain pen and small pocket planner on wood grain, warm champagne highlight, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "最后给你一个今晚就能完成的行动：打开手机备忘录，写下三个问题：第一我现在有什么技能或资源能解决别人实际问题？第二想进入的领域有没有真实客户需求、能不能低成本验证？第三未来半年只专注一件事，该选什么？",
+          "highlights": [
+            "备忘录三个问题"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s27",
+      "image": "scene-27.jpg",
+      "motion": "pan_right",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, uplifting sunlit studio mid-shot, 30-year-old East Asian female local creator/freelancer with hair tied in a neat low bun, wearing an understated dark slate utility coat and practical crossbody bag carefully wrapping up and delivering a crisp physical product package / presentation folder with quiet pride under bright natural daylight, genuine first-milestone accomplishment, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "lines": [
+        {
+          "text": "写完后定个小目标，别先想着半年赚多少，先拿下第一个真实客户、完成第一个作品、解决第一个实际问题，拿到第一个能证明能力的结果，再持续优化积累。",
+          "highlights": [
+            "拿到第一个结果"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s28",
+      "image": "scene-28.jpg",
+      "motion": "hold_breathe",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, dignified early-morning portrait near tall apartment windows, 32-year-old East Asian ordinary working man with neat short black hair, slight fatigue around the eyes, wearing a muted charcoal jacket over a simple grey crew-neck sweater dressed neatly straightening his dark jacket sleeve while looking forward calmly toward warm golden sunrise light without regret, generous quiet amber upper space for centerpiece quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "quote",
+          "position": "upper",
+          "startOffset": 0.35,
+          "duration": 5.4,
+          "lines": [
+            {
+              "text": "最可怕的不是起点低",
+              "highlights": []
+            },
+            {
+              "text": "而是每隔一段时间，就把一切推倒重来",
+              "highlights": [
+                "把一切推倒重来"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "记住：普通人最可怕的，不是起点低，而是每隔一段时间，就把自己辛苦积累的一切推倒重来。",
+          "highlights": [
+            "把一切推倒重来"
+          ],
+          "pauseAfterMs": 280
+        },
+        {
+          "text": "不要总想着一夜翻身，先让自己不再走回头路。选定方向、控制风险，把一件事做深做透。",
+          "highlights": [
+            "把一件事做深做透"
+          ],
+          "pauseAfterMs": 260
+        }
+      ]
+    },
+    {
+      "id": "s29",
+      "image": "scene-29.jpg",
+      "motion": "pan_left",
+      "transition": "crossfade",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, crisp bright morning medium shot on a clean sunlit metropolitan street, 32-year-old East Asian ordinary working man with neat short black hair, slight fatigue around the eyes, wearing a muted charcoal jacket over a simple grey crew-neck sweater striding firmly forward holding a structured leather folio bag as golden daylight warms modern architectural glass around him, purposeful growth, clean upper space for thesis quote, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "thesis",
+          "position": "upper",
+          "startOffset": 0.35,
+          "duration": 4.8,
+          "lines": [
+            {
+              "text": "改变命运，不是等机会砸中你",
+              "highlights": []
+            },
+            {
+              "text": "而是让自己成为有能力接住机会的人",
+              "highlights": [
+                "接住机会的人"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "当你拥有了真正能解决问题的能力，拥有了别人认可的成果，你才会慢慢拥有更多选择。改变命运，从来不是等一个机会砸中你，而是让自己逐渐成为一个有能力接住机会的人。",
+          "highlights": [
+            "有能力接住机会的人"
+          ],
+          "pauseAfterMs": 320
+        }
+      ]
+    },
+    {
+      "id": "s30",
+      "image": "scene-30.jpg",
+      "motion": "zoom_out",
+      "transition": "crossfade",
+      "sfx": "chime.mp3",
+      "imagePrompt": "American adult animated film still, modern graphic novel realism, bold crisp black ink linework, high-contrast cel-shaded shadows with painterly depth, 16:9 widescreen, subtle film grain, expansive uplifting golden sunrise wide pull-back shot across an open bright city promenade bathed in champagne morning sunlight, diverse everyday adults—professionals, creators, technicians—striding confidently toward a wide hopeful horizon, open warm sky for final quote and brand closing card, calm darker lower 22% for subtitles, strictly NO readable text, NO Chinese characters, NO English letters, NO numbers, NO watermarks, NO logo.",
+      "heroSubtitles": [
+        {
+          "variant": "closing",
+          "position": "upper",
+          "startOffset": 0.35,
+          "duration": 4.0,
+          "lines": [
+            {
+              "text": "看懂世界 · 洞察人性 · 进化人生",
+              "highlights": [
+                "进化人生"
+              ]
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "如果你也正处在人生迷茫期，评论区留下四个字：重新开始。也可以说说，你现在最想改变的，到底是哪一件事？",
+          "highlights": [
+            "重新开始"
+          ],
+          "pauseAfterMs": 300
+        },
+        {
+          "text": "这里是《认知成长进化论》，看懂世界，洞察人性，进化人生。",
+          "highlights": [
+            "认知成长进化论"
+          ],
+          "pauseAfterMs": 450
+        }
+      ]
+    }
+  ]
+}

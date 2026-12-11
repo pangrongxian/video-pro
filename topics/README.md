@@ -14,6 +14,7 @@
 | 第 6 期 | [为什么你越替别人考虑，越没人替你考虑？](file:///Users/rongxianpang/Desktop/video-pro/topics/s01e06-为什么你越替别人考虑，越没人替你考虑.md) | 人际关系 · 边界意识 · 讨好心理 | `7m 27.85s (447.85s)` | 善良没有错，但没有边界的善良最后往往委屈自己；学会拒绝、表达与观察双向关系，才能既善待世界也善待自己。 | [output_high.mp4](file:///Users/rongxianpang/Desktop/video-pro/episodes/s01e06-over-accommodating-boundaries/output_high.mp4) |
 | 第 7 期 | [成年人的世界，没有人会因为你过得难，就对你手下留情](file:///Users/rongxianpang/Desktop/video-pro/topics/s01e07-成年人的世界，没有人会因为你过得难，就对你手下留情.md) | 现实认知 · 人性洞察 · 个人成长 | `8m 47.33s (527.33s)` | 生活不会因为你很难就暂停，学会面对现实、保护自己、持续增值与重新选择，一点一点拿回主动权。 | [output_high.mp4](file:///Users/rongxianpang/Desktop/video-pro/episodes/s01e07-adult-reality-choices/output_high.mp4) |
 | 第 8 期 | [为什么你干了那么多活，老板还是觉得你不值钱？](file:///Users/rongxianpang/Desktop/video-pro/topics/s01e08-为什么你干了那么多活，老板还是觉得你不值钱.md) | 职场认知 · 个人价值 · 结果思维 | `4m 52.84s (292.84s)` | 不要只证明自己有多忙，要让别人看见你解决了什么问题，并积累可迁移能力。 | [output_high.mp4](file:///Users/rongxianpang/Desktop/video-pro/episodes/s01e08-busy-vs-valuable/output_high.mp4) |
+| 第 9 期 | [普通人想改变命运，千万别再犯这三个错误](file:///Users/rongxianpang/Desktop/video-pro/topics/s01e09-普通人想改变命运，千万别再犯这三个错误.md) | 个人成长 · 风险控制 · 长期主义 | `6m 18.64s (378.64s)` | 普通人最可怕的不是起点低，而是隔一段时间就把辛苦积累的一切推倒重来；控风险、定方向、持续积累。 | [output_high.mp4](file:///Users/rongxianpang/Desktop/video-pro/episodes/s01e09-change-destiny-three-mistakes/output_high.mp4) |
 
 ## 二、后续新期归档规范
 
